@@ -96,7 +96,7 @@ Key components:
 For L2-normalized embeddings, cosine similarity is equivalent to inner product:
 
 $$
-\operatorname{cosine}(q,d) = \hat{q} \cdot \hat{d}
+\cos(q,d) = \hat{q} \cdot \hat{d}
 $$
 
 This allows the same vector representations to be used for NumPy-based exact search and FAISS inner product indexes.
